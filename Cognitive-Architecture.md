@@ -41,5 +41,7 @@ Once all plugins are loaded, start the RosInit script (described inside the gith
 - The projection from RewardPeak project on dimension 1 to the action/state field, the motor states project on dimension 0. The same issue happens with exploration and exploitation (most likely a bug).
 - In order to not have an exception when running a SpaceToRate widget, you have to briefly start and stop the experiment (also most likely a bug).
 
+After an exploration, you can simply save the memory trace by saving the serializable data (included in Cedar). You could after load it in the exploitation file.
 
 
+Feel free to open an issue if something unexpected happen.
