@@ -2,4 +2,4 @@
 
 ## Architecture Design
 
-
+[[images/explore.png]]
