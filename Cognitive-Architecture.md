@@ -2,4 +2,4 @@
 
 ## Architecture Design
 
-![explore](https://github.com/rouzinho/DynamicExploration/Figures/explore.png)
+
