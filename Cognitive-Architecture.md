@@ -32,8 +32,14 @@ Before launching the cedar files, you have to load different plugins :
 
 [Dynamic Matrix Slice](https://github.com/rouzinho/DynaMatrixSlice)
 
+[Motion Detector](https://github.com/rouzinho/MotionDetector)
+The motion detector is a simple python script, it has to be running on the computer running the robot. The script send Float64 over ROS.
+
 ### Running the architecture
 
 Once all plugins are loaded, start the RosInit script (described inside the github). Open one of the architecture file (.json). Some of the parameters are changing everytime : 
-- The projection from RewardPeak project on dimension 1 to the action/state field, the motor states project on dimension 0. The same issue happend with exploration and exploitation (most likely a bug).
+- The projection from RewardPeak project on dimension 1 to the action/state field, the motor states project on dimension 0. The same issue happens with exploration and exploitation (most likely a bug).
 - In order to not have an exception when running a SpaceToRate widget, you have to briefly start and stop the experiment (also most likely a bug).
+
+
+
