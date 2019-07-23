@@ -2,13 +2,17 @@
 
 ## Architecture Design
 
+### Generate actions for Motor Babbling
+
+[[images/gen_actions.png]]
+
 ### Exploration
 
-[[images/explore.png]]
+[[images/pure_explore.png]]
 
 ### Exploitation
 
-[[images/exploitation.png]]
+[[images/exploit_final.png]]
 
 ## Cedar 
 
