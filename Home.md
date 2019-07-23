@@ -37,7 +37,9 @@ The motion detector is a simple python script, it has to be running on the compu
 
 ### Running the architecture
 
-Once all plugins are loaded, start the RosInit script (described inside the github). Open one of the architecture file (.json). Some of the parameters are changing everytime : 
+The complete set of parameters can be found within the architecture files. Just click on any widget to check them.
+
+Once all plugins are loaded, start the RosInit script (described inside the github). Open one of the architecture file (.json). The 2D to 1D projections of the parameters are changing sometime : 
 - The projection from RewardPeak project on dimension 1 to the action/state field, the motor states project on dimension 0. The same issue happens with exploration and exploitation (most likely a bug).
 
 
