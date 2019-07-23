@@ -12,7 +12,7 @@
 
 ### Exploitation
 
-[[images/exploit_final.png]]
+[[images/exploit.png]]
 
 ## Cedar 
 
