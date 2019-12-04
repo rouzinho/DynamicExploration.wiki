@@ -2,23 +2,19 @@
 
 ## Architecture Design
 
-### Generate actions for Motor Babbling
+### Exploration with Actions Generation
 
-[[images/gen_actions.png]]
-
-### Exploration
-
-[[images/pure_explore.png]]
+[[images/explore_complete.png]]
 
 ### Exploitation
 
 [[images/exploit_final.png]]
 
-## Cedar 
+## Cedar
 
 ### Loading the plugins
 
-Before launching the cedar files, you have to load different plugins : 
+Before launching the cedar files, you have to load different plugins :
 
 [Ros Init Plugin](https://github.com/rouzinho/RosInitCedar)
 
@@ -41,7 +37,7 @@ The motion detector is a simple python script, it has to be running on the compu
 
 ### Running the architecture
 
-Once all plugins are loaded, start the RosInit script (described inside the github). Open one of the architecture file (.json). Some of the parameters are changing everytime : 
+Once all plugins are loaded, start the RosInit script (described inside the github). Open one of the architecture file (.json). Some of the parameters are changing everytime :
 - The projection from RewardPeak project on dimension 1 to the action/state field, the motor states project on dimension 0. The same issue happens with exploration and exploitation (most likely a bug).
 - In order to not have an exception when running a SpaceToRate widget, you have to briefly start and stop the experiment (also most likely a bug).
 
