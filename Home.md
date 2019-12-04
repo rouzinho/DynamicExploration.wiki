@@ -33,15 +33,17 @@ The motion detector is a simple python script, it has to be running on the compu
 
 ### Running the architecture
 
-<<<<<<< HEAD
-Once all plugins are loaded, start the RosInit script (described inside the github). Open one of the architecture file (.json). Some of the parameters are changing everytime :
-=======
+First  start the RosInit script (described inside the RosInit github).
+
+Once all plugins are loaded, open one of the architecture file (.json).
+
 The complete set of parameters can be found within the architecture files. Just click on any widget to check them.
 
-Once all plugins are loaded, start the RosInit script (described inside the github). Open one of the architecture file (.json). The 2D to 1D projections of the parameters are changing sometime : 
->>>>>>> 1aa12610276e08a0dae9ae337e60543ac518eab0
-- The projection from RewardPeak project on dimension 1 to the action/state field, the motor states project on dimension 0. The same issue happens with exploration and exploitation (most likely a bug).
+Some of the 1D to 2D projections are marked as red at the beginning (software bug) , this is because you need to run the architecture quickly (1 sec is enough).
 
+So, click on run and pause it after 1 second. Don't bother with error message you could have. Then, you just have to reset the projections :
+
+- The projection from RewardPeak project on dimension 1 to the action/state field, the projection from motor states project on dimension 0. 
 
 After an exploration, you can simply save the memory trace by saving the serializable data (included in Cedar). You could after load it in the exploitation file.
 
