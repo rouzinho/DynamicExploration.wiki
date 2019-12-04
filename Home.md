@@ -43,8 +43,8 @@ Some of the 1D to 2D projections are marked as red at the beginning (software bu
 
 So, click on run and pause it after 1 second. Don't bother with error message you could have. Then, you just have to reset the projections :
 
-- The projection from RewardPeak project on dimension 1 to the action/state field, the projection from motor states project on dimension 0.
-- The projection of the encoder project on dimension 0. 
+- The projection from RewardPeak projects on dimension 1 to the action/state field, the projection from motor states project on dimension 0.
+- The projection of the encoder projects on dimension 0. 
 
 After an exploration, you can simply save the memory trace by saving the serializable data (included in Cedar) that you can load it after in the exploitation file.
 
